@@ -10,4 +10,11 @@ Dataset: "Credit Card Fraud Detection" by the ULB Machine Learning Group, on Kag
     streamlit run app.py
 
 ## Results
-Add the test PR-AUC, precision and recall printed by train.py.
+- Model: Random Forest
+- Test PR-AUC: 0.833
+- Precision (fraud): 88.9%
+- Recall (fraud): 75.8%
+
+**Live demo:** https://credit-card-fraud-detection-eyipipxm4zke6kecg2vt2g.streamlit.app/
+
+The demo sample contains extra fraud cases so that detections are visible.
